@@ -215,6 +215,10 @@ namespace ExampleTools
                             break;
                         }
 
+                    case "example_backgroundable_tool":
+                        output = ExampleHandler.ExampleBackgroundableTool(out exitCode);
+                        break;
+
                     case "get_example_context":
                         {
                             string configString = GetConfigString("exampleString");

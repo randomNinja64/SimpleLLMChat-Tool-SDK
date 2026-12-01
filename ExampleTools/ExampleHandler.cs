@@ -79,6 +79,22 @@ namespace ExampleTools
             return "example 1x1 PNG @0,0 1x1";
         }
 
+        public static string ExampleBackgroundableTool(out int exitCode)
+        {
+            exitCode = 0;
+
+            try
+            {
+                // TODO: implement tool logic here
+                return "example_backgroundable_tool result";
+            }
+            catch (Exception ex)
+            {
+                exitCode = -1;
+                return "Error: " + ex.Message;
+            }
+        }
+
         public static string GetContext(string configString, int configInt, bool configBool)
         {
             return "Example Tools context: exampleString=" + configString

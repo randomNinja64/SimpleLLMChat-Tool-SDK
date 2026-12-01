@@ -68,7 +68,13 @@
         },
         {
             "name": "example_tool_with_image",
-            "description": "Demonstrates returning an image via the JSON result envelope (1x1 PNG).",
+            "description": "An example tool that returns an image via the JSON result envelope (1x1 PNG).",
+            "parameters": []
+        },
+        {
+            "name": "example_backgroundable_tool",
+            "description": "An example tool that is able to be run in the background.",
+            "backgroundable": true,
             "parameters": []
         }
     ]
